@@ -16,8 +16,8 @@ export const navigation = [
     href: "/books",
   },
   {
-    label: "Podcast",
-    href: "/podcast",
+    label: "ANE Podcast",
+    href: "/ane-podcast",
   },
   {
     label: "Video",
