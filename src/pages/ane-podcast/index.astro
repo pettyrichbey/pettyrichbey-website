@@ -20,10 +20,6 @@ const segments = [
   { icon: "⚖️", title: "Petty or Not?", label: "ANE Debate", description: "You heard the situation. Now decide: petty or not?" },
 ];
 
-const socialLinks = [
-  { label: "Facebook Community", href: "https://www.facebook.com/" },
-  { label: "YouTube", href: "https://www.youtube.com/@AbsolutelyNoExcusesPod" },
-];
 ---
 
 <BaseLayout
@@ -143,12 +139,12 @@ const socialLinks = [
       </div>
       <div class="community-actions">
         <a class="btn btn-gold" href="https://www.youtube.com/@AbsolutelyNoExcusesPod" target="_blank" rel="noopener noreferrer">SUBSCRIBE ON YOUTUBE ↗</a>
-        <a class="btn btn-outline" href="https://www.facebook.com/search/groups/?q=Absolutely%20No%20Excuses%20Podcast" target="_blank" rel="noopener noreferrer">FIND THE FACEBOOK COMMUNITY ↗</a>
+        <a class="btn btn-outline" href="#listen">FIND YOUR LISTENING PLATFORM ↓</a>
       </div>
     </section>
 
     <footer class="ane-footer">
-      <img src="/images/podcast/anepod.png" alt="ANE Podcast" loading="lazy"/>
+      <div class="footer-mark" aria-label="ANE Podcast"><span>A.N.E.</span><small>ABSOLUTELY NO EXCUSES</small></div>
       <p class="eyebrow">BEY MIRROR MEDIA PRESENTS</p>
       <h2>A.N.E. PODCAST</h2>
       <p>UNFILTERED VOICES. UNDENIABLE PERSPECTIVES.<br/><strong>NO APOLOGIES OR EXCUSES.</strong></p>
@@ -240,7 +236,9 @@ const socialLinks = [
   .community-band>div:first-child>p:last-child { max-width:510px;color:#b4c1b7;line-height:1.7; }
   .community-actions { display:flex;min-width:240px;flex-direction:column;gap:12px; }
   .ane-footer { display:flex;flex-direction:column;align-items:center;padding:72px 20px 50px;text-align:center; }
-  .ane-footer img { width:112px;height:112px;object-fit:contain;mix-blend-mode:screen; }
+  .footer-mark { display:flex;flex-direction:column;align-items:center;justify-content:center;width:112px;height:112px;border:2px solid var(--gold);border-radius:50%;background:radial-gradient(circle,#14512f,#031009 72%);box-shadow:0 0 28px rgba(0,201,130,.18),inset 0 0 20px rgba(217,180,95,.15); }
+  .footer-mark span { color:var(--gold-light);font-family:Georgia,serif;font-size:34px;font-weight:900;letter-spacing:-.08em; }
+  .footer-mark small { margin-top:4px;color:#f4e3b6;font-size:5px;font-weight:900;letter-spacing:.12em; }
   .ane-footer h2 { margin:14px 0;color:var(--gold);font-family:Georgia,serif;font-size:36px;letter-spacing:.08em; }
   .ane-footer>p:not(.eyebrow) { color:#aab7ad;font-size:11px;line-height:2;letter-spacing:.1em; }
   .ane-footer>p strong { color:var(--gold); }
