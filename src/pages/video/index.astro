@@ -1,7 +1,35 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 
+const worker = "https://prb-digital-delivery.pettyrichbey.workers.dev";
+
 const videos = [
+  {
+    title: "INTOXICATED",
+    file: `${worker}/media/intoxicated-video`,
+    audio: `${worker}/media/intoxicated`,
+    category: "Music Video",
+    project: "Tunnel of Love: ACT I",
+    description: "The official visual for INTOXICATED, the lead single from Tunnel of Love: ACT I — Masterpiece Theatre.",
+    featured: true,
+  },
+  {
+    title: "HEADACHE",
+    file: `${worker}/media/headache-video`,
+    audio: `${worker}/media/headache`,
+    category: "Music Video",
+    project: "Petty Rich Bey",
+    description: "The official HEADACHE visual and audio release.",
+    featured: false,
+  },
+  {
+    title: "Yami Yami",
+    file: `${worker}/media/yami-yami-video`,
+    category: "Anime-inspired Visual",
+    project: "No Passport Needed",
+    description: "An anime-inspired visual from the No Passport Needed universe.",
+    featured: false,
+  },
   {
     title: "Watermelon & Wine",
     file: "/videos/watermelon.mp4",
@@ -56,6 +84,7 @@ const videos = [
       "The visual for Goofy Ass Bitch.",
     featured: false,
   },
+
 ];
 
 const featuredVideo = videos.find((video) => video.featured) ?? videos[0];
@@ -154,6 +183,12 @@ const libraryVideos = videos.filter((video) => video.file !== featuredVideo.file
             <source src={featuredVideo.file} type="video/mp4" />
             Your browser does not support the video player.
           </video>
+          {featuredVideo.audio && (
+            <div class="border-t border-zinc-800 bg-zinc-950 px-6 py-4">
+              <p class="mb-2 text-[10px] uppercase tracking-[.25em] text-[#c8b58b]">Listen to the audio</p>
+              <audio controls preload="none" class="w-full"><source src={featuredVideo.audio} type="audio/mpeg" /></audio>
+            </div>
+          )}
 
           <div class="border-t border-zinc-800 bg-zinc-950 p-8 md:p-10">
             <div class="flex flex-wrap items-center gap-3 text-xs uppercase tracking-[0.3em] text-[#c8b58b]">
@@ -196,6 +231,12 @@ const libraryVideos = videos.filter((video) => video.file !== featuredVideo.file
                 <source src={video.file} type="video/mp4" />
                 Your browser does not support the video player.
               </video>
+              {video.audio && (
+                <div class="border-t border-zinc-800 bg-zinc-950 px-6 py-4">
+                  <p class="mb-2 text-[10px] uppercase tracking-[.25em] text-[#c8b58b]">Listen to the audio</p>
+                  <audio controls preload="none" class="w-full"><source src={video.audio} type="audio/mpeg" /></audio>
+                </div>
+              )}
 
               <div class="p-7 md:p-8">
                 <div class="flex flex-wrap items-center gap-3 text-xs uppercase tracking-[0.28em] text-[#c8b58b]">
